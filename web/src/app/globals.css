@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070B14;
+  --foreground: #ffffff;
+
+  --primary: #5B5BFF;
+  --secondary: #8B5CF6;
+  --accent: #00D4FF;
+
+  --card: rgba(255,255,255,0.05);
+}
+
+
+body {
+  background:
+  radial-gradient(
+    circle at top,
+    rgba(91,91,255,0.15),
+    transparent 40%
+  ),
+  var(--background);
+
+  color: var(--foreground);
+  font-family: Inter, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+

@@ -1,0 +1,43 @@
+# Firebase service account key
+backend/firebase-service-account.json
+
+# General
+.DS_Store
+Thumbs.db
+
+# Python
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# Next
+web/.next/
+apps/web/.next/
+apps/web/.turbo/
+apps/web/.vercel/
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.packages
+mobile/.metadata
+
+# IDEs
+.vscode/
+.idea/
+
+# Chroma DB
+.chroma_db/
+
+# others
+dist/
+coverage/
